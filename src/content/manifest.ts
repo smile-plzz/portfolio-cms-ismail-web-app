@@ -387,7 +387,7 @@ export const experiences: Experience[] = [
     role: "Executive — Customer Relationship Management",
     org: "Devsnest LLC",
     orgNote: "Shopify-native SaaS",
-    period: "Apr 2025 —",
+    period: "Apr 2025 — Oct 2026",
     bullets: [
       "Managed end-to-end merchant lifecycle for a Shopify-native SaaS platform, including store access provisioning, app installation, and widget configuration across multiple merchant environments. Ensured smooth onboarding and deployment, reducing setup friction and enabling consistent activation of core product features across merchant stores.",
       "Conducted requirement analysis and translated merchant needs into clear feature specifications; collaborated with development teams to track, prioritize, and resolve technical issues. Led feature QA and validation, performed merchant-level testing, and ensured production readiness. Managed merchant reporting, documented feature updates, and maintained structured communication throughout the development lifecycle using tools like ReAmaze and Trello.",

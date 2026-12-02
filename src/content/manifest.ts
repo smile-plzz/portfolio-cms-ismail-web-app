@@ -470,8 +470,8 @@ export const education = [
   {
     degree: "Masters in Information Technology",
     institution: "Jahangirnagar University",
-    period: "2026 expected",
-    gpa: "3.52 / 4.00",
+    period: "2026",
+    gpa: "3.58 / 4.00",
     department: null,
     coursework: [
       "Cloud & Mobile Computing",
